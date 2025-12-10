@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: bold;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    height: 15vh;
+    background-color: #a0e9ff;
+    padding: 10px;
+}
+
+section {
+    height: 15vh;
+    background-color: #c8ffbd;
+    text-align: center;
+    line-height: 15vh;
+}
+
+.content {
+    height: 55vh;
+    width: 100%;
+}
+
+nav {
+    width: 200px;
+    height: 40px;
+    background-color: #788bff;
+    float: right;
+    text-align: center;
+    line-height: 40px;
+    margin-top: 10px;
+    margin-right: 20px;
+
+    /* вот код, для того, что бы идеально справа в углу было, по другому не получается  */
+                                                /* position: absolute;
+                                                top: 0;
+                                                right: 0; */
+                                            }
+
+.header-text {
+    text-align: center;
+    clear: both;
+}
+
+aside {
+    width: 25%;
+    height: 55vh;
+    float: left;
+    background-color: #e0dede;
+    text-align: center;
+    line-height: 55vh;
+    
+}
+
+main {
+    width: 75%;
+    height: 55vh;
+    float: left;
+    background-color: #75dbe5;
+    text-align: center;
+    line-height: 55vh;
+    
+}
+
+
+footer {
+    height: 15vh;
+    background-color: #d08bd8;
+    text-align: center;
+    line-height: 15vh;
+    clear: both;
+}
